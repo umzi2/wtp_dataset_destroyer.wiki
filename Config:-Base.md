@@ -26,7 +26,7 @@ options = PipelineOptions(
 
 ```
 
-#### Parameter Descriptions:
+## Parameter Descriptions:
 
 * **input** — Directory containing the source images (HQ).
 * **output** — Directory where the generated dataset will be saved.
