@@ -35,7 +35,7 @@ degratation = Degradation(
     ),
 )
 ```
-
+## Parameter Descriptions:
 * **filters** — a list of blur filters to be applied.
 * **kernel** — the base kernel size. For most filters, the final kernel size is calculated as `ceil(kernel) * 2 + 1`. For example, if `1.1` is provided for the `box` filter, the resulting kernel size will be `5`, where the three central values are equal to `1` and the remaining values are `0.1`.
 * **target_kernels** — a list of kernel sizes for each filter. If not specified, the value from `kernel` is used. In practice, this parameter defines the actual kernel sizes, while `kernel` serves as the base value. The kernel size for `motion` cannot be set here and is configured via a separate parameter.
@@ -44,5 +44,6 @@ degratation = Degradation(
 * **ring_thickness** — the ring thickness for the `ring` filter.
 * **probability** — the probability of applying the degradation. For example, `0.5` corresponds to 50% and `0.75` to 75%.
 * **seed** — the degradation seed. When set, it overrides the global seed, freezing the degradation output and ensuring reproducibility.
-Default Values (Implementation):
+
+## Default Values (Implementation):
 https://github.com/umzi2/wtp_dataset_destroyer/blob/rework/pepedd/nodes/blur/schemas.py
